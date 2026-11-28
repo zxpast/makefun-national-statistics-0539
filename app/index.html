@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Portal Statistik Indonesia</title>
+<meta name="description" content="NusaStat: portal statistik nasional Indonesia. Penduduk, ekonomi, tenaga kerja, kemiskinan, perdagangan dan provinsi — angka asli BPS 2024/2025 dengan sumber dan tahun di tiap angka.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f2a4a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='32' font-weight='700' fill='%23d9a441' text-anchor='middle'%3ENS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/" aria-label="NusaStat beranda">
+      <span class="brand-mark" aria-hidden="true">NS</span>
+      <span class="brand-text"><strong>NusaStat</strong><small>Portal Statistik Indonesia</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-route="home">Beranda</a>
+      <a href="#/penduduk" data-route="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-route="ekonomi">Ekonomi</a>
+      <a href="#/tenaga-kerja" data-route="tenaga-kerja">Tenaga Kerja</a>
+      <a href="#/kemiskinan" data-route="kemiskinan">Kemiskinan</a>
+      <a href="#/perdagangan" data-route="perdagangan">Perdagangan</a>
+      <a href="#/provinsi" data-route="provinsi">Provinsi</a>
+      <a href="#/metodologi" data-route="metodologi">Metodologi</a>
+      <a href="#/unduh" data-route="unduh">Unduh Data</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="sitefoot">
+  <div class="wrap foot-in">
+    <div>
+      <strong>NusaStat</strong> — portal statistik nasional Indonesia, dibangun mandiri.
+      Semua angka di situs ini dikutip dari publikasi Badan Pusat Statistik (BPS)
+      dan pemerintah provinsi, dengan sumber dan tahun dicantumkan di tiap angka.
+    </div>
+    <div class="foot-links">
+      <a href="#/metodologi">Metodologi &amp; sumber</a>
+      <a href="#/unduh">Unduh data (CSV)</a>
+      <a href="#/">Kembali ke beranda</a>
+    </div>
+    <p class="foot-note">Data terakhir diperbarui: November 2026. Angka dibulatkan;
+    selisih penjumlahan karena pembulatan. Situs ini berjalan penuh tanpa jaringan.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>

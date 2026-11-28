@@ -1,0 +1,27 @@
+{
+  "homeTextStart": "NS\nNusaStat\nPortal Statistik Indonesia\nBeranda\nPenduduk\nEkonomi\nTenaga Kerja\nKemiskinan\nPerdagangan\nProvinsi\nMetodologi\nUnduh Data\nINDONESIA · DATA RESMI 2024–2025\nStatistik Indonesia, satu tempat.\n\nP",
+  "homeKpis": 6,
+  "yearSelectChanged": true,
+  "searchRows": 1,
+  "searchHasBali": true,
+  "sortFirstByName": "Aceh",
+  "lineChartOn": true,
+  "tabDesaStart": "11,08% penduduk miskin di perdesaan pada Maret 2025 — 3,66 poin di atas kota. Pe",
+  "dlStatus": "Berkas nusastat-penduduk.csv (7 baris) mulai diunduh.",
+  "consoleErrors": 0,
+  "consoleErrorDetail": [],
+  "failedRequests": 0,
+  "failedDetail": [],
+  "externalRequests": 0,
+  "externalUrls": [],
+  "badStatus": [],
+  "requestedUrls": [
+    "http://127.0.0.1:8091/index.html",
+    "http://127.0.0.1:8091/style.css",
+    "http://127.0.0.1:8091/main.js",
+    "http://127.0.0.1:8091/charts.js",
+    "http://127.0.0.1:8091/data.js",
+    "http://127.0.0.1:8091/format.js",
+    "http://127.0.0.1:8091/views.js"
+  ]
+}
